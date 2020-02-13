@@ -20,10 +20,10 @@ To try mod\_pywebsocket, please do:
 ```
 git clone https://github.com/GoogleChromeLabs/pywebsocket3.git
 ```
-and follow the instructions in the [README](../blob/tree/master/README.md).
+and follow the instructions in the [README](../tree/master/README.md).
 
 To run mod\_pywebsocket as a standalone server, please read comments in
-[mod\_pywebsocket/standalone.py](../blob/tree/master/mod_pywebsocket/standalone.py).
+[mod\_pywebsocket/standalone.py](../tree/master/mod_pywebsocket/standalone.py).
 
 See [TestingYourWebSocketImplementation](TestingYourWebSocketImplementation) for quick tutorial for testing your WebSocket implementation using pywebsocket.
 
