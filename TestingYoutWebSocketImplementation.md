@@ -31,7 +31,7 @@ import base64
 import hashlib
 def accept(v):
   s = hashlib.sha1()
-  s.update(v + '258EAFA5-E914-47DA-95CA-C5AB0DC85B11')
+  s.update(v + b'258EAFA5-E914-47DA-95CA-C5AB0DC85B11')
   return base64.b64encode(s.digest())
 ```
 
