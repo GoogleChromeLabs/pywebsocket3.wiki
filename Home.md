@@ -2,7 +2,7 @@
 
 ## What is it? ##
 The pywebsocket3 project aims to provide a [WebSocket](https://tools.ietf.org/html/rfc6455) standalone server.
-It is the successor of the [original pywebsocket project](https://github.com/google/pywebsocket)which is now deprecated and archived.
+It is the successor of the [original pywebsocket project](https://github.com/google/pywebsocket) which is now deprecated and archived.
 
 Run this to read the general document:
 ```
