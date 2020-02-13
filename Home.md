@@ -20,7 +20,7 @@ To try mod\_pywebsocket, please do:
 ```
 git clone https://github.com/google/pywebsocket.git
 ```
-and follow the instructions in [README](../blob/master/README).
+and follow the instructions in the [README](../blob/master/README).
 
 To run mod\_pywebsocket as a standalone server, please read comments in
 [mod\_pywebsocket/standalone.py](../blob/master/mod_pywebsocket/standalone.py).
